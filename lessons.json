@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Days 3–5",
+  "lesson": "Finnish A1 — Days 3–6",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -242,6 +242,106 @@
       "note": "Review: tässä (here), minun kirjani (my book).",
       "type": "sentence",
       "lesson": "Day 5"
+    },
+    {
+      "id": "d6-etunimi",
+      "front": "etunimi",
+      "back": "first name",
+      "exampleFi": "Mikä sinun etunimesi on?",
+      "exampleEn": "What is your first name?",
+      "note": "Compound: etu (front) + nimi (name).",
+      "type": "vocabulary",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-sukunimi",
+      "front": "sukunimi",
+      "back": "surname / last name",
+      "exampleFi": "Mikä sinun sukunimesi on?",
+      "exampleEn": "What is your surname?",
+      "note": "Compound: suku (family) + nimi (name).",
+      "type": "vocabulary",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-oppikirja",
+      "front": "oppikirja",
+      "back": "textbook",
+      "exampleFi": "Tämä on minun oppikirjani.",
+      "exampleEn": "This is my textbook.",
+      "note": "Compound: oppi (learning) + kirja (book).",
+      "type": "vocabulary",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-vowel-back",
+      "front": "auto + -ssa = ?",
+      "back": "autossa — in the car",
+      "exampleFi": "Kirja on autossa.",
+      "exampleEn": "The book is in the car.",
+      "note": "a/o/u words take back-vowel suffixes such as -ssa.",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-vowel-front",
+      "front": "kylmä + -ssä = ?",
+      "back": "kylmässä — in the cold",
+      "exampleFi": "Olen kylmässä vedessä.",
+      "exampleEn": "I am in cold water.",
+      "note": "ä/ö/y words take front-vowel suffixes such as -ssä.",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-vowel-neutral",
+      "front": "kieli + -ko/-kö = ?",
+      "back": "kielikö",
+      "exampleFi": "Suomen kielikö?",
+      "exampleEn": "The Finnish language, you mean?",
+      "note": "Words containing only e/i take front-vowel suffixes (-kö/-ssä).",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-question-back",
+      "front": "on + -ko/-kö = ?",
+      "back": "onko",
+      "exampleFi": "Onko tämä kirja?",
+      "exampleEn": "Is this a book?",
+      "note": "The vowel o means choose -ko.",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-question-front",
+      "front": "tämä + -ko/-kö = ?",
+      "back": "tämäkö",
+      "exampleFi": "Tämäkö on sinun kirjasi?",
+      "exampleEn": "Is this the one that's your book?",
+      "note": "The vowel ä means choose -kö. Attaching it to tämä emphasizes 'this'.",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-compound-last",
+      "front": "Which part controls vowel harmony in compound words?",
+      "back": "The last component.",
+      "exampleFi": "suklaajäätelössä",
+      "exampleEn": "in the chocolate ice cream",
+      "note": "suklaa + jäätelö + -ssä; jäätelö controls the suffix.",
+      "type": "grammar",
+      "lesson": "Day 6"
+    },
+    {
+      "id": "d6-no-articles",
+      "front": "Does Finnish have a/an/the?",
+      "back": "No articles.",
+      "exampleFi": "Tämä on kirja.",
+      "exampleEn": "This is a book.",
+      "note": "Context determines whether English uses a or the.",
+      "type": "grammar",
+      "lesson": "Day 6"
     }
   ]
 }
