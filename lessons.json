@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Days 3–6",
+  "lesson": "Finnish A1 — Days 3–7",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -342,6 +342,56 @@
       "note": "Context determines whether English uses a or the.",
       "type": "grammar",
       "lesson": "Day 6"
+    },
+    {
+      "id": "d7-kirja-autossa",
+      "front": "The book is in the car. → Finnish?",
+      "back": "Kirja on autossa.",
+      "exampleFi": "Kirja on autossa.",
+      "exampleEn": "The book is in the car.",
+      "note": "Location ending goes on auto, not kirja.",
+      "type": "grammar",
+      "lesson": "Day 7"
+    },
+    {
+      "id": "d7-kotona",
+      "front": "kotona",
+      "back": "at home",
+      "exampleFi": "En ole kotona.",
+      "exampleEn": "I am not at home.",
+      "note": "Kotona = at home; talossa = in the house.",
+      "type": "vocabulary",
+      "lesson": "Day 7"
+    },
+    {
+      "id": "d7-oppikirja",
+      "front": "Tämä on oppikirja.",
+      "back": "This is a textbook.",
+      "exampleFi": "Tämä on oppikirja.",
+      "exampleEn": "This is a textbook.",
+      "note": "oppi + kirja = oppikirja. No location ending needed.",
+      "type": "sentence",
+      "lesson": "Day 7"
+    },
+    {
+      "id": "d7-kieli",
+      "front": "kieli + -ko/-kö → ?",
+      "back": "kielikö",
+      "exampleFi": "Kielikö?",
+      "exampleEn": "The language, you mean?",
+      "note": "Only neutral vowels e/i: choose -kö.",
+      "type": "grammar",
+      "lesson": "Day 7"
+    },
+    {
+      "id": "d7-minun-nimeni",
+      "front": "Minun ___ on Leo.",
+      "back": "nimeni",
+      "exampleFi": "Minun nimeni on Leo.",
+      "exampleEn": "My name is Leo.",
+      "note": "Standard: minun nimeni; colloquial: mun nimi.",
+      "type": "grammar",
+      "lesson": "Day 7"
     }
   ]
 }
