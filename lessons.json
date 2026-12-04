@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Days 3–7",
+  "lesson": "Finnish A1 — Days 3–8",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -392,6 +392,86 @@
       "note": "Standard: minun nimeni; colloquial: mun nimi.",
       "type": "grammar",
       "lesson": "Day 7"
+    },
+    {
+      "id": "d8-mika",
+      "front": "mikä",
+      "back": "what / which (for identifying something)",
+      "exampleFi": "Mikä tämä on?",
+      "exampleEn": "What is this?",
+      "note": "Used to ask what something is.",
+      "type": "vocabulary",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-kuka",
+      "front": "kuka",
+      "back": "who",
+      "exampleFi": "Kuka hän on?",
+      "exampleEn": "Who is he/she?",
+      "note": "Used to ask about a person.",
+      "type": "vocabulary",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-missa",
+      "front": "missä",
+      "back": "where (at/in what place)",
+      "exampleFi": "Missä sinä olet?",
+      "exampleEn": "Where are you?",
+      "note": "Asks for a location, not movement.",
+      "type": "vocabulary",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-mita",
+      "front": "mitä",
+      "back": "what (partitive form of mikä)",
+      "exampleFi": "Mitä kuuluu?",
+      "exampleEn": "How are you?",
+      "note": "Learn in expressions first; mikä and mitä are not always interchangeable.",
+      "type": "grammar",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-kuka-tuo",
+      "front": "Kuka tuo on?",
+      "back": "Who is that?",
+      "exampleFi": "Kuka tuo on? — Hän on Anna.",
+      "exampleEn": "Who is that? — She is Anna.",
+      "note": "Kuka asks about a person; tuo means that.",
+      "type": "sentence",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-missa-kirja",
+      "front": "Missä kirja on?",
+      "back": "Where is the book?",
+      "exampleFi": "Missä kirja on? — Se on tässä.",
+      "exampleEn": "Where is the book? — It's right here.",
+      "note": "Missä asks about a location; tässä gives an exact location.",
+      "type": "sentence",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-mika-sinun-nimesi",
+      "front": "Mikä sinun nimesi on?",
+      "back": "What is your name?",
+      "exampleFi": "Mikä sinun nimesi on? — Nimeni on Leo.",
+      "exampleEn": "What is your name? — My name is Leo.",
+      "note": "Use mikä to ask for a name; standard possessive form nimesi.",
+      "type": "sentence",
+      "lesson": "Day 8"
+    },
+    {
+      "id": "d8-question-difference",
+      "front": "Onko tämä kirja? / Mikä tämä on?",
+      "back": "Is this a book? / What is this?",
+      "exampleFi": "Onko tämä kirja? — On.",
+      "exampleEn": "Is this a book? — Yes.",
+      "note": "Onko starts a yes/no question. Mikä asks for information.",
+      "type": "grammar",
+      "lesson": "Day 8"
     }
   ]
 }
