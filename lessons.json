@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Days 3–8",
+  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–9",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -472,6 +472,356 @@
       "note": "Onko starts a yes/no question. Mikä asks for information.",
       "type": "grammar",
       "lesson": "Day 8"
+    },
+    {
+      "id": "d9-phrase-1",
+      "front": "hei",
+      "back": "hello",
+      "exampleFi": "Hei! Mitä kuuluu?",
+      "exampleEn": "Hello! How are you?",
+      "note": "Neutral greeting.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-2",
+      "front": "moi",
+      "back": "hi",
+      "exampleFi": "Moi! Hauska tutustua.",
+      "exampleEn": "Hi! Nice to meet you.",
+      "note": "Informal greeting.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-3",
+      "front": "terve",
+      "back": "hello / hi",
+      "exampleFi": "Terve! Mitä kuuluu?",
+      "exampleEn": "Hi! How are you?",
+      "note": "Common casual greeting.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-4",
+      "front": "Hyvää huomenta!",
+      "back": "Good morning!",
+      "exampleFi": "Huomenta!",
+      "exampleEn": "Morning!",
+      "note": "Short form: Huomenta!",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-5",
+      "front": "Hyvää päivää!",
+      "back": "Good day!",
+      "exampleFi": "Päivää!",
+      "exampleEn": "Good day!",
+      "note": "Polite daytime greeting.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-6",
+      "front": "Hyvää iltaa!",
+      "back": "Good evening!",
+      "exampleFi": "Iltaa!",
+      "exampleEn": "Evening!",
+      "note": "Short form: Iltaa!",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-7",
+      "front": "Hyvää yötä!",
+      "back": "Good night!",
+      "exampleFi": "Hyvää yötä! Nuku hyvin!",
+      "exampleEn": "Good night! Sleep well!",
+      "note": "Used before sleeping or parting at night.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-8",
+      "front": "Nuku hyvin!",
+      "back": "Sleep well!",
+      "exampleFi": "Hyvää yötä! Nuku hyvin!",
+      "exampleEn": "Good night! Sleep well!",
+      "note": "Nuku is an imperative.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-9",
+      "front": "Nähdään!",
+      "back": "See you!",
+      "exampleFi": "Nähdään huomenna!",
+      "exampleEn": "See you tomorrow!",
+      "note": "Common farewell.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-10",
+      "front": "Näkemiin!",
+      "back": "Goodbye!",
+      "exampleFi": "Kiitos ja näkemiin!",
+      "exampleEn": "Thank you and goodbye!",
+      "note": "Polite farewell.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-11",
+      "front": "Hei hei!",
+      "back": "Bye!",
+      "exampleFi": "Hei hei! Nähdään!",
+      "exampleEn": "Bye! See you!",
+      "note": "Casual farewell.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-12",
+      "front": "Moi moi!",
+      "back": "Bye!",
+      "exampleFi": "Moi moi! Nähdään huomenna!",
+      "exampleEn": "Bye! See you tomorrow!",
+      "note": "Casual farewell; also heippa and moikka.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-13",
+      "front": "Tervetuloa!",
+      "back": "Welcome!",
+      "exampleFi": "Tervetuloa suomen kurssille!",
+      "exampleEn": "Welcome to the Finnish course!",
+      "note": "Used to welcome somebody.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-14",
+      "front": "Hauska tutustua!",
+      "back": "Nice to meet you!",
+      "exampleFi": "Hei! Hauska tutustua!",
+      "exampleEn": "Hi! Nice to meet you!",
+      "note": "Used at a first meeting.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-15",
+      "front": "Kiitos samoin!",
+      "back": "Thank you, likewise!",
+      "exampleFi": "Hauska tutustua! — Kiitos samoin!",
+      "exampleEn": "Nice to meet you! — Thanks, likewise!",
+      "note": "Samoin means likewise.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-16",
+      "front": "Kiitos!",
+      "back": "Thank you!",
+      "exampleFi": "Kiitos paljon!",
+      "exampleEn": "Thank you very much!",
+      "note": "Common expression of thanks.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-17",
+      "front": "Ole hyvä!",
+      "back": "Here you are / You're welcome",
+      "exampleFi": "Ole hyvä! — Kiitos!",
+      "exampleEn": "Here you are! — Thank you!",
+      "note": "Used when offering something or responding to thanks.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-18",
+      "front": "Ei kestä!",
+      "back": "You're welcome / Don't mention it",
+      "exampleFi": "Kiitos! — Ei kestä!",
+      "exampleEn": "Thank you! — You're welcome!",
+      "note": "Response to thanks.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-19",
+      "front": "Anteeksi!",
+      "back": "Excuse me / Sorry",
+      "exampleFi": "Anteeksi, onko tämä paikka vapaa?",
+      "exampleEn": "Excuse me, is this seat free?",
+      "note": "For apologies or getting attention.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-20",
+      "front": "Ei se mitään!",
+      "back": "It's OK / Never mind",
+      "exampleFi": "Anteeksi! — Ei se mitään!",
+      "exampleEn": "Sorry! — It's OK!",
+      "note": "Response to an apology.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-21",
+      "front": "Hyvää ruokahalua!",
+      "back": "Enjoy your meal!",
+      "exampleFi": "Hyvää ruokahalua kaikille!",
+      "exampleEn": "Enjoy your meal, everyone!",
+      "note": "Said before a meal.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-22",
+      "front": "Kiitos ruoasta!",
+      "back": "Thank you for the food!",
+      "exampleFi": "Kiitos ruoasta, oli hyvää.",
+      "exampleEn": "Thanks for the food, it was good.",
+      "note": "Said after eating.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-23",
+      "front": "Kiitos, oli hyvää.",
+      "back": "Thank you, it was good.",
+      "exampleFi": "Kiitos, oli hyvää.",
+      "exampleEn": "Thank you, it was good.",
+      "note": "Oli is the past form of on.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-24",
+      "front": "Kippis!",
+      "back": "Cheers!",
+      "exampleFi": "Kippis!",
+      "exampleEn": "Cheers!",
+      "note": "A toast; Skool! is another expression.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-25",
+      "front": "joo",
+      "back": "yes / yeah",
+      "exampleFi": "Joo, on.",
+      "exampleEn": "Yes, it is.",
+      "note": "Informal affirmative.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-26",
+      "front": "kyllä",
+      "back": "yes",
+      "exampleFi": "Kyllä, olen.",
+      "exampleEn": "Yes, I am.",
+      "note": "Neutral affirmative.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-27",
+      "front": "ei",
+      "back": "no",
+      "exampleFi": "Ei, en ole.",
+      "exampleEn": "No, I am not.",
+      "note": "Also a third-person negative verb.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-28",
+      "front": "Mitä kuuluu?",
+      "back": "How are you?",
+      "exampleFi": "Mitä kuuluu? — Hyvää, kiitos.",
+      "exampleEn": "How are you? — Good, thanks.",
+      "note": "Learn as a complete phrase.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-29",
+      "front": "Minulle kuuluu hyvää.",
+      "back": "I'm doing well.",
+      "exampleFi": "Minulle kuuluu hyvää. Entä sinulle?",
+      "exampleEn": "I'm doing well. And you?",
+      "note": "Minulle means to me.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-30",
+      "front": "Entä sinulle?",
+      "back": "And you?",
+      "exampleFi": "Hyvää, kiitos. Entä sinulle?",
+      "exampleEn": "Good, thanks. And you?",
+      "note": "Follow-up to Mitä kuuluu?",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-31",
+      "front": "Ihan hyvää, kiitos.",
+      "back": "Pretty good, thanks.",
+      "exampleFi": "Mitä kuuluu? — Ihan hyvää, kiitos.",
+      "exampleEn": "How are you? — Pretty good, thanks.",
+      "note": "Ihan can mean quite or really depending on context.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-32",
+      "front": "Moikka!",
+      "back": "Hi / Bye",
+      "exampleFi": "Moikka! Nähdään!",
+      "exampleEn": "Bye! See you!",
+      "note": "Informal greeting or farewell.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-33",
+      "front": "Heippa!",
+      "back": "Bye / Hi",
+      "exampleFi": "Heippa! Nähdään huomenna!",
+      "exampleEn": "Bye! See you tomorrow!",
+      "note": "Informal.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-34",
+      "front": "Nähdään huomenna!",
+      "back": "See you tomorrow!",
+      "exampleFi": "Moi moi! Nähdään huomenna!",
+      "exampleEn": "Bye! See you tomorrow!",
+      "note": "Huomenna means tomorrow.",
+      "type": "vocabulary",
+      "lesson": "Day 9"
+    },
+    {
+      "id": "d9-phrase-35",
+      "front": "Skool!",
+      "back": "Cheers!",
+      "exampleFi": "Skool!",
+      "exampleEn": "Cheers!",
+      "note": "Alternative to Kippis!",
+      "type": "vocabulary",
+      "lesson": "Day 9"
     }
   ]
 }
