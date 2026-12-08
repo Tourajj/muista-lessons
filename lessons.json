@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–9",
+  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–10",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -822,6 +822,196 @@
       "note": "Alternative to Kippis!",
       "type": "vocabulary",
       "lesson": "Day 9"
+    },
+    {
+      "id": "d10-1",
+      "front": "ja",
+      "back": "and",
+      "exampleFi": "Minä olen Leo ja hän on Anna.",
+      "exampleEn": "I am Leo and she is Anna.",
+      "note": "Connects words or clauses.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-2",
+      "front": "suomen kurssi",
+      "back": "Finnish course",
+      "exampleFi": "Onko täällä suomen kurssi?",
+      "exampleEn": "Is there a Finnish course here?",
+      "note": "Suomen is the genitive of suomi (Finnish language).",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-3",
+      "front": "paikka",
+      "back": "place / seat",
+      "exampleFi": "Onko tämä paikka vapaa?",
+      "exampleEn": "Is this seat available?",
+      "note": "Context determines whether paikka means place or seat.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-4",
+      "front": "vapaa",
+      "back": "free / available",
+      "exampleFi": "Tämä paikka on vapaa.",
+      "exampleEn": "This seat is available.",
+      "note": "Also means free in other contexts.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-5",
+      "front": "kiva",
+      "back": "nice / great",
+      "exampleFi": "Kiva! Hauska tutustua.",
+      "exampleEn": "Great! Nice to meet you.",
+      "note": "Common informal adjective or reaction.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-6",
+      "front": "hyvä",
+      "back": "good",
+      "exampleFi": "Hyvä! Tämä on oikea kurssi.",
+      "exampleEn": "Good! This is the right course.",
+      "note": "Hyvä is the basic form; hyvää occurs in greetings.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-7",
+      "front": "opettaja",
+      "back": "teacher",
+      "exampleFi": "Hän on opettaja.",
+      "exampleEn": "He/she is a teacher.",
+      "note": "No article in Finnish.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-8",
+      "front": "Miten se kirjoitetaan?",
+      "back": "How is it spelled?",
+      "exampleFi": "Anteeksi, miten se kirjoitetaan?",
+      "exampleEn": "Excuse me, how is it spelled?",
+      "note": "Miten = how; kirjoitetaan is an impersonal form.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-9",
+      "front": "kirjoittaa",
+      "back": "to write",
+      "exampleFi": "Minä kirjoitan nimeni.",
+      "exampleEn": "I write my name.",
+      "note": "Kirjoitetaan = is written / spelled in the textbook question.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-10",
+      "front": "okei",
+      "back": "OK / alright",
+      "exampleFi": "Okei, kiitos.",
+      "exampleEn": "OK, thanks.",
+      "note": "Common acknowledgment.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-11",
+      "front": "kurssipäivä",
+      "back": "course day",
+      "exampleFi": "Tänään on kurssipäivä.",
+      "exampleEn": "Today is a course day.",
+      "note": "Compound: kurssi + päivä; plural kurssipäivät.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-12",
+      "front": "kello",
+      "back": "clock / o’clock",
+      "exampleFi": "Kurssi on kello 18.",
+      "exampleEn": "The course is at 6 p.m.",
+      "note": "Kello before a time means at that time.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-13",
+      "front": "kurssille",
+      "back": "to the course",
+      "exampleFi": "Tervetuloa suomen kurssille!",
+      "exampleEn": "Welcome to the Finnish course!",
+      "note": "-lle expresses destination here.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-14",
+      "front": "kurssilla",
+      "back": "at the course / in class",
+      "exampleFi": "Me olemme kurssilla.",
+      "exampleEn": "We are attending the course.",
+      "note": "-lla expresses location or participation here.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-15",
+      "front": "Onko tämä paikka vapaa?",
+      "back": "Is this seat available?",
+      "exampleFi": "Anteeksi, onko tämä paikka vapaa?",
+      "exampleEn": "Excuse me, is this seat available?",
+      "note": "Answer On or Ei ole.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-16",
+      "front": "Kuka sinä olet?",
+      "back": "Who are you?",
+      "exampleFi": "Kuka sinä olet? — Olen Leo.",
+      "exampleEn": "Who are you? — I am Leo.",
+      "note": "Kuka asks about identity.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-20",
+      "front": "se",
+      "back": "it / that",
+      "exampleFi": "Miten se kirjoitetaan?",
+      "exampleEn": "How is it spelled?",
+      "note": "In spoken Finnish se also commonly refers to a person.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-21",
+      "front": "kurssipäivät",
+      "back": "course days",
+      "exampleFi": "Kurssipäivät ovat tiistai ja torstai.",
+      "exampleEn": "The course days are Tuesday and Thursday.",
+      "note": "Plural subject takes ovat.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
+    },
+    {
+      "id": "d10-22",
+      "front": "suomi",
+      "back": "Finnish (language)",
+      "exampleFi": "Minä opiskelen suomea.",
+      "exampleEn": "I study Finnish.",
+      "note": "Suomi with capital S is Finland; suomi is the language.",
+      "type": "vocabulary",
+      "lesson": "Day 10"
     }
   ]
 }
