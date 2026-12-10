@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–10",
+  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–11",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -1012,6 +1012,186 @@
       "note": "Suomi with capital S is Finland; suomi is the language.",
       "type": "vocabulary",
       "lesson": "Day 10"
+    },
+    {
+      "id": "d11-1",
+      "front": "tuli",
+      "back": "fire",
+      "exampleFi": "Tuli on kuuma.",
+      "exampleEn": "Fire is hot.",
+      "note": "Short u; contrast tuuli (wind).",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-2",
+      "front": "tuuli",
+      "back": "wind",
+      "exampleFi": "Tuuli on kylmä.",
+      "exampleEn": "The wind is cold.",
+      "note": "Long uu; contrast tuli (fire).",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-3",
+      "front": "tili",
+      "back": "account",
+      "exampleFi": "Minulla on tili.",
+      "exampleEn": "I have an account.",
+      "note": "Short i; contrast tiili.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-4",
+      "front": "tiili",
+      "back": "brick",
+      "exampleFi": "Tämä on tiili.",
+      "exampleEn": "This is a brick.",
+      "note": "Long ii.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-5",
+      "front": "takki",
+      "back": "jacket",
+      "exampleFi": "Tämä on takki.",
+      "exampleEn": "This is a jacket.",
+      "note": "Back vowel a; double kk.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-6",
+      "front": "täkki",
+      "back": "quilt / blanket",
+      "exampleFi": "Tämä on täkki.",
+      "exampleEn": "This is a quilt.",
+      "note": "Front vowel ä; double kk.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-7",
+      "front": "kuu",
+      "back": "moon / month",
+      "exampleFi": "Kuu on taivaalla.",
+      "exampleEn": "The moon is in the sky.",
+      "note": "Long uu, back vowel.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-8",
+      "front": "kyy",
+      "back": "adder / viper",
+      "exampleFi": "Tämä on kyy.",
+      "exampleEn": "This is an adder.",
+      "note": "Long yy, front rounded vowel.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-9",
+      "front": "tuli / tuuli",
+      "back": "fire / wind",
+      "exampleFi": "Tuli on kuuma. Tuuli on kylmä.",
+      "exampleEn": "Fire is hot. The wind is cold.",
+      "note": "Vowel length changes meaning.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-10",
+      "front": "kuka / kukka",
+      "back": "who / flower",
+      "exampleFi": "Kuka hän on? Tämä on kukka.",
+      "exampleEn": "Who is he/she? This is a flower.",
+      "note": "Double k changes meaning.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-11",
+      "front": "mato / matto",
+      "back": "worm / rug",
+      "exampleFi": "Tämä on matto.",
+      "exampleEn": "This is a rug.",
+      "note": "Single t versus double tt.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-12",
+      "front": "sana / saana",
+      "back": "sana = word; saana = a name (Saana)",
+      "exampleFi": "Tämä on sana.",
+      "exampleEn": "This is a word.",
+      "note": "Practise short a versus long aa.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-13",
+      "front": "a, o, u / ä, ö, y",
+      "back": "back vowels / front vowels",
+      "exampleFi": "takki / täkki",
+      "exampleEn": "jacket / quilt",
+      "note": "Contrast vowel quality; e and i are neutral in harmony.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-16",
+      "front": "sata / sataa",
+      "back": "hundred / it rains",
+      "exampleFi": "Tänään sataa.",
+      "exampleEn": "It is raining today.",
+      "note": "Short versus long final a.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-17",
+      "front": "passi / pässi",
+      "back": "passport / ram",
+      "exampleFi": "Tässä on passi.",
+      "exampleEn": "Here is a passport.",
+      "note": "a versus ä; double ss.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-18",
+      "front": "suo / syö",
+      "back": "bog / eats",
+      "exampleFi": "Hän syö.",
+      "exampleEn": "He/she eats.",
+      "note": "Contrast uo and yö diphthongs.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-19",
+      "front": "söpö",
+      "back": "cute",
+      "exampleFi": "Tämä on söpö.",
+      "exampleEn": "This is cute.",
+      "note": "Rounded front vowel ö.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
+    },
+    {
+      "id": "d11-20",
+      "front": "tyyli",
+      "back": "style",
+      "exampleFi": "Tämä on minun tyylini.",
+      "exampleEn": "This is my style.",
+      "note": "Long yy.",
+      "type": "vocabulary",
+      "lesson": "Day 11"
     }
   ]
 }
