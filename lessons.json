@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–11",
+  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–12",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -1192,6 +1192,376 @@
       "note": "Long yy.",
       "type": "vocabulary",
       "lesson": "Day 11"
+    },
+    {
+      "id": "d12-letter-0",
+      "front": "A — kirjaimen nimi?",
+      "back": "aa — Finnish name of the letter A",
+      "exampleFi": "Kirjain A: aa.",
+      "exampleEn": "Letter A: aa.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-1",
+      "front": "B — kirjaimen nimi?",
+      "back": "bee — Finnish name of the letter B",
+      "exampleFi": "Kirjain B: bee.",
+      "exampleEn": "Letter B: bee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-2",
+      "front": "C — kirjaimen nimi?",
+      "back": "see — Finnish name of the letter C",
+      "exampleFi": "Kirjain C: see.",
+      "exampleEn": "Letter C: see.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-3",
+      "front": "D — kirjaimen nimi?",
+      "back": "dee — Finnish name of the letter D",
+      "exampleFi": "Kirjain D: dee.",
+      "exampleEn": "Letter D: dee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-4",
+      "front": "E — kirjaimen nimi?",
+      "back": "ee — Finnish name of the letter E",
+      "exampleFi": "Kirjain E: ee.",
+      "exampleEn": "Letter E: ee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-5",
+      "front": "F — kirjaimen nimi?",
+      "back": "äf — Finnish name of the letter F",
+      "exampleFi": "Kirjain F: äf.",
+      "exampleEn": "Letter F: äf.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-6",
+      "front": "G — kirjaimen nimi?",
+      "back": "gee — Finnish name of the letter G",
+      "exampleFi": "Kirjain G: gee.",
+      "exampleEn": "Letter G: gee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-7",
+      "front": "H — kirjaimen nimi?",
+      "back": "hoo — Finnish name of the letter H",
+      "exampleFi": "Kirjain H: hoo.",
+      "exampleEn": "Letter H: hoo.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-8",
+      "front": "I — kirjaimen nimi?",
+      "back": "ii — Finnish name of the letter I",
+      "exampleFi": "Kirjain I: ii.",
+      "exampleEn": "Letter I: ii.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-9",
+      "front": "J — kirjaimen nimi?",
+      "back": "jii — Finnish name of the letter J",
+      "exampleFi": "Kirjain J: jii.",
+      "exampleEn": "Letter J: jii.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-10",
+      "front": "K — kirjaimen nimi?",
+      "back": "koo — Finnish name of the letter K",
+      "exampleFi": "Kirjain K: koo.",
+      "exampleEn": "Letter K: koo.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-11",
+      "front": "L — kirjaimen nimi?",
+      "back": "äl — Finnish name of the letter L",
+      "exampleFi": "Kirjain L: äl.",
+      "exampleEn": "Letter L: äl.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-12",
+      "front": "M — kirjaimen nimi?",
+      "back": "äm — Finnish name of the letter M",
+      "exampleFi": "Kirjain M: äm.",
+      "exampleEn": "Letter M: äm.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-13",
+      "front": "N — kirjaimen nimi?",
+      "back": "än — Finnish name of the letter N",
+      "exampleFi": "Kirjain N: än.",
+      "exampleEn": "Letter N: än.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-14",
+      "front": "O — kirjaimen nimi?",
+      "back": "oo — Finnish name of the letter O",
+      "exampleFi": "Kirjain O: oo.",
+      "exampleEn": "Letter O: oo.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-15",
+      "front": "P — kirjaimen nimi?",
+      "back": "pee — Finnish name of the letter P",
+      "exampleFi": "Kirjain P: pee.",
+      "exampleEn": "Letter P: pee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-16",
+      "front": "Q — kirjaimen nimi?",
+      "back": "kuu — Finnish name of the letter Q",
+      "exampleFi": "Kirjain Q: kuu.",
+      "exampleEn": "Letter Q: kuu.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-17",
+      "front": "R — kirjaimen nimi?",
+      "back": "är — Finnish name of the letter R",
+      "exampleFi": "Kirjain R: är.",
+      "exampleEn": "Letter R: är.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-18",
+      "front": "S — kirjaimen nimi?",
+      "back": "äs — Finnish name of the letter S",
+      "exampleFi": "Kirjain S: äs.",
+      "exampleEn": "Letter S: äs.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-19",
+      "front": "T — kirjaimen nimi?",
+      "back": "tee — Finnish name of the letter T",
+      "exampleFi": "Kirjain T: tee.",
+      "exampleEn": "Letter T: tee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-20",
+      "front": "U — kirjaimen nimi?",
+      "back": "uu — Finnish name of the letter U",
+      "exampleFi": "Kirjain U: uu.",
+      "exampleEn": "Letter U: uu.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-21",
+      "front": "V — kirjaimen nimi?",
+      "back": "vee — Finnish name of the letter V",
+      "exampleFi": "Kirjain V: vee.",
+      "exampleEn": "Letter V: vee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-22",
+      "front": "W — kirjaimen nimi?",
+      "back": "kaksois-vee — Finnish name of the letter W",
+      "exampleFi": "Kirjain W: kaksois-vee.",
+      "exampleEn": "Letter W: kaksois-vee.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-23",
+      "front": "X — kirjaimen nimi?",
+      "back": "äks — Finnish name of the letter X",
+      "exampleFi": "Kirjain X: äks.",
+      "exampleEn": "Letter X: äks.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-24",
+      "front": "Y — kirjaimen nimi?",
+      "back": "yy — Finnish name of the letter Y",
+      "exampleFi": "Kirjain Y: yy.",
+      "exampleEn": "Letter Y: yy.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-25",
+      "front": "Z — kirjaimen nimi?",
+      "back": "tseta — Finnish name of the letter Z",
+      "exampleFi": "Kirjain Z: tseta.",
+      "exampleEn": "Letter Z: tseta.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-26",
+      "front": "Å — kirjaimen nimi?",
+      "back": "ruotsalainen oo — Finnish name of the letter Å",
+      "exampleFi": "Kirjain Å: ruotsalainen oo.",
+      "exampleEn": "Letter Å: ruotsalainen oo.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-27",
+      "front": "Ä — kirjaimen nimi?",
+      "back": "ää — Finnish name of the letter Ä",
+      "exampleFi": "Kirjain Ä: ää.",
+      "exampleEn": "Letter Ä: ää.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-letter-28",
+      "front": "Ö — kirjaimen nimi?",
+      "back": "öö — Finnish name of the letter Ö",
+      "exampleFi": "Kirjain Ö: öö.",
+      "exampleEn": "Letter Ö: öö.",
+      "note": "Say the Finnish letter name, not the English one.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-0",
+      "front": "aakkoset",
+      "back": "alphabet",
+      "exampleFi": "Opettelen suomen aakkosia.",
+      "exampleEn": "I am learning the Finnish alphabet.",
+      "note": "Plural word.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-1",
+      "front": "kirjain",
+      "back": "letter",
+      "exampleFi": "Mikä kirjain tämä on?",
+      "exampleEn": "What letter is this?",
+      "note": "A letter of the alphabet.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-2",
+      "front": "Mikä kirjain tämä on?",
+      "back": "What letter is this?",
+      "exampleFi": "Mikä kirjain tämä on? — Se on Ä.",
+      "exampleEn": "What letter is this? — It is Ä.",
+      "note": "Mikä asks for identification.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-3",
+      "front": "Voitko toistaa?",
+      "back": "Can you repeat?",
+      "exampleFi": "Anteeksi, voitko toistaa?",
+      "exampleEn": "Excuse me, can you repeat?",
+      "note": "Polite request.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-4",
+      "front": "Voitko sanoa hitaammin?",
+      "back": "Can you say it more slowly?",
+      "exampleFi": "Anteeksi, voitko sanoa hitaammin?",
+      "exampleEn": "Excuse me, can you say it more slowly?",
+      "note": "Hitaammin means more slowly.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-5",
+      "front": "kaksi koota",
+      "back": "two Ks",
+      "exampleFi": "Nimessä on kaksi koota.",
+      "exampleEn": "There are two Ks in the name.",
+      "note": "You can also repeat the letter name twice.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-6",
+      "front": "Se kirjoitetaan...",
+      "back": "It is spelled...",
+      "exampleFi": "Se kirjoitetaan L-E-O.",
+      "exampleEn": "It is spelled L-E-O.",
+      "note": "Impersonal form of kirjoittaa.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
+    },
+    {
+      "id": "d12-phrase-7",
+      "front": "Miten sinun nimesi kirjoitetaan?",
+      "back": "How is your name spelled?",
+      "exampleFi": "Miten sinun nimesi kirjoitetaan? — L-E-O.",
+      "exampleEn": "How is your name spelled? — L-E-O.",
+      "note": "Standard written form.",
+      "type": "vocabulary",
+      "lesson": "Day 12"
     }
   ]
 }
