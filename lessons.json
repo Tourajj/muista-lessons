@@ -1,7 +1,7 @@
 {
   "format": "muista-lessons",
   "version": 2,
-  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–12",
+  "lesson": "Finnish A1 — Chapter 1 extended, Days 3–13",
   "cards": [
     {
       "id": "d3-en-ole",
@@ -1562,6 +1562,296 @@
       "note": "Standard written form.",
       "type": "vocabulary",
       "lesson": "Day 12"
+    },
+    {
+      "id": "d13-number-0",
+      "front": "nolla",
+      "back": "0",
+      "exampleFi": "Numero 0 on nolla.",
+      "exampleEn": "The number 0 is 0.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-1",
+      "front": "yksi",
+      "back": "1",
+      "exampleFi": "Numero 1 on yksi.",
+      "exampleEn": "The number 1 is 1.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-2",
+      "front": "kaksi",
+      "back": "2",
+      "exampleFi": "Numero 2 on kaksi.",
+      "exampleEn": "The number 2 is 2.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-3",
+      "front": "kolme",
+      "back": "3",
+      "exampleFi": "Numero 3 on kolme.",
+      "exampleEn": "The number 3 is 3.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-4",
+      "front": "neljä",
+      "back": "4",
+      "exampleFi": "Numero 4 on neljä.",
+      "exampleEn": "The number 4 is 4.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-5",
+      "front": "viisi",
+      "back": "5",
+      "exampleFi": "Numero 5 on viisi.",
+      "exampleEn": "The number 5 is 5.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-6",
+      "front": "kuusi",
+      "back": "6",
+      "exampleFi": "Numero 6 on kuusi.",
+      "exampleEn": "The number 6 is 6.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-7",
+      "front": "seitsemän",
+      "back": "7",
+      "exampleFi": "Numero 7 on seitsemän.",
+      "exampleEn": "The number 7 is 7.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-8",
+      "front": "kahdeksan",
+      "back": "8",
+      "exampleFi": "Numero 8 on kahdeksan.",
+      "exampleEn": "The number 8 is 8.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-9",
+      "front": "yhdeksän",
+      "back": "9",
+      "exampleFi": "Numero 9 on yhdeksän.",
+      "exampleEn": "The number 9 is 9.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-10",
+      "front": "kymmenen",
+      "back": "10",
+      "exampleFi": "Numero 10 on kymmenen.",
+      "exampleEn": "The number 10 is 10.",
+      "note": "Practise accurate vowel and consonant length.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-11",
+      "front": "yksitoista",
+      "back": "11",
+      "exampleFi": "Numero 11 on yksitoista.",
+      "exampleEn": "The number 11 is 11.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-12",
+      "front": "kaksitoista",
+      "back": "12",
+      "exampleFi": "Numero 12 on kaksitoista.",
+      "exampleEn": "The number 12 is 12.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-13",
+      "front": "kolmetoista",
+      "back": "13",
+      "exampleFi": "Numero 13 on kolmetoista.",
+      "exampleEn": "The number 13 is 13.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-14",
+      "front": "neljätoista",
+      "back": "14",
+      "exampleFi": "Numero 14 on neljätoista.",
+      "exampleEn": "The number 14 is 14.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-15",
+      "front": "viisitoista",
+      "back": "15",
+      "exampleFi": "Numero 15 on viisitoista.",
+      "exampleEn": "The number 15 is 15.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-16",
+      "front": "kuusitoista",
+      "back": "16",
+      "exampleFi": "Numero 16 on kuusitoista.",
+      "exampleEn": "The number 16 is 16.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-17",
+      "front": "seitsemäntoista",
+      "back": "17",
+      "exampleFi": "Numero 17 on seitsemäntoista.",
+      "exampleEn": "The number 17 is 17.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-18",
+      "front": "kahdeksantoista",
+      "back": "18",
+      "exampleFi": "Numero 18 on kahdeksantoista.",
+      "exampleEn": "The number 18 is 18.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-19",
+      "front": "yhdeksäntoista",
+      "back": "19",
+      "exampleFi": "Numero 19 on yhdeksäntoista.",
+      "exampleEn": "The number 19 is 19.",
+      "note": "Basic number + toista.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-number-20",
+      "front": "kaksikymmentä",
+      "back": "20",
+      "exampleFi": "Numero 20 on kaksikymmentä.",
+      "exampleEn": "The number 20 is 20.",
+      "note": "kaksi + kymmentä.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-0",
+      "front": "Kuinka vanha sinä olet?",
+      "back": "How old are you?",
+      "exampleFi": "Kuinka vanha sinä olet? — Olen kaksikymmentä vuotta vanha.",
+      "exampleEn": "How old are you? — I am twenty years old.",
+      "note": "You can answer simply Olen kaksikymmentä.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-1",
+      "front": "Kuinka monta?",
+      "back": "How many?",
+      "exampleFi": "Kuinka monta kirjaa?",
+      "exampleEn": "How many books?",
+      "note": "The counted noun normally takes singular partitive.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-2",
+      "front": "vuosi",
+      "back": "year",
+      "exampleFi": "Yksi vuosi.",
+      "exampleEn": "One year.",
+      "note": "Partitive: vuotta.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-3",
+      "front": "vuotta",
+      "back": "years (partitive)",
+      "exampleFi": "Olen kaksikymmentä vuotta vanha.",
+      "exampleEn": "I am twenty years old.",
+      "note": "Use vuotta after numbers greater than one in this expression.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-4",
+      "front": "yksi kirja / kaksi kirjaa",
+      "back": "one book / two books",
+      "exampleFi": "Tässä on kaksi kirjaa.",
+      "exampleEn": "Here are two books.",
+      "note": "After cardinal numbers greater than one in basic counting, use singular partitive.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-5",
+      "front": "vanha",
+      "back": "old",
+      "exampleFi": "Kuinka vanha olet?",
+      "exampleEn": "How old are you?",
+      "note": "Used when asking age.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-6",
+      "front": "numero",
+      "back": "number",
+      "exampleFi": "Mikä numero tämä on?",
+      "exampleEn": "What number is this?",
+      "note": "Useful in number practice.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
+    },
+    {
+      "id": "d13-phrase-7",
+      "front": "monta",
+      "back": "many / how many in questions",
+      "exampleFi": "Kuinka monta kirjaa?",
+      "exampleEn": "How many books?",
+      "note": "Learn the question as a pattern.",
+      "type": "vocabulary",
+      "lesson": "Day 13"
     }
   ]
 }
